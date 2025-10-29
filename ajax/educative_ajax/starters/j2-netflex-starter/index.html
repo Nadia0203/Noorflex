@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflex</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1> Noorfl🎬x</h1>
+
+    <nav>
+      <ul>
+        <li><a href="#movies-grid">Films</a></li>
+        <li><a href="#series-grid">Séries</a></li>
+        <li><a href="#animation-grid">Enfants</a></li>
+        <li><a href="#foreign-grid">Critiqués</a></li>
+      </ul>
+    </nav>
+
+    <form id="search-form">
+      <input type="text" id="search-input" placeholder="Rechercher...">
+      <button type="submit">🔍</button>
+    </form>
+  </header>
+
+  <section id="hero-banner">
+    <div class="banner-content">
+      <h2 id="banner-title"></h2>
+      <p id="banner-overview"></p>
+    </div>
+  </section>
+
+  <main>
+    <h2 class="section-title">Top 10 Films Populaires</h2>
+    <div class="grid" id="movies-grid"></div>
+
+    <h2 class="section-title">Séries Populaires</h2>
+    <div class="grid" id="series-grid"></div>
+
+    <h2 class="section-title">Dessins Animés Populaires</h2>
+    <div class="grid" id="animation-grid"></div>
+
+    <h2 class="section-title">Films les plus critiqués</h2>
+    <div class="grid" id="foreign-grid"></div>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="#">Mentions Légales</a>
+      <a href="#">Confidentialité</a>
+      <a href="#">Conditions d’Utilisation</a>
+      <a href="#">Assistance</a>
+    </div>
+
+    <div class="footer-socials">
+      <a href="https://github.com/tonGithub" target="_blank">GitHub</a>
+      <a href="https://www.instagram.com/tonInsta" target="_blank">Instagram</a>
+      <a href="https://facebook.com/tonFacebook" target="_blank">Facebook</a>
+    </div>
+
+    <p>© 2025 Netflex by Nadia</p>
+  </footer>
+
+  
+  <div id="modal">
+    <div class="modal-content">
+      <span id="close-btn">×</span>
+
+      <div class="video-container" id="video-container">
+        <iframe id="trailer-iframe" frameborder="0" allowfullscreen></iframe>
+      </div>
+
+      <img id="modal-poster">
+      <h2 id="modal-title"></h2>
+      <p id="modal-rating"></p>
+      <p id="modal-overview"></p>
+
+      <button id="fav-btn">Favori ❤️</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
